@@ -1,0 +1,19 @@
+{
+  "id": "roche-ao3",
+  "name": "AO3 同人馆",
+  "version": "1.0.0",
+  "description": "高还原 AO3 同人档案与追更界面。读取角色人设、用户面具、世界书与记忆生成同人正文，支持 8 套文风与自定义文风工坊、单章重 roll、酒馆式翻页、读者评论、AO3 作品卡片直发聊天。",
+  "author": "a00234735-max",
+  "entry": "https://raw.githubusercontent.com/a00234735-max/roche-ao3/main/roche-ao3.js",
+  "hash": "",
+  "permissions": [
+    "persona:read",
+    "character:read",
+    "memory:read",
+    "worldbook:read",
+    "ai:chat",
+    "chat",
+    "storage",
+    "ui"
+  ]
+}
